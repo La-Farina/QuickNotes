@@ -1,0 +1,50 @@
+# QuickNotes - one configuration file. No plugins enabled or bundled.
+[window]
+title = "QuickNotes"
+width = 1060
+height = 730
+
+[editor]
+font_family = "monospace"
+font_size = 12
+wrap = false
+tab_width = 4
+margin = 16
+
+[ui]
+header = true
+statusbar = true
+
+[theme]
+background = "#ffffff"
+text = "#20242c"
+caret = "#2563eb"
+selection = "#cfe4ff"
+selection_text = "#182c47"
+bar = "#f4f6f8"
+status = "#4b5563"
+accent = "#2563eb"
+custom_css = ""
+
+[performance]
+undo_levels = 32
+max_open_kib = 1024
+software_renderer = true
+renderer = "cairo"
+# Keeps LLVM/Mesa graphics libraries out of the measured Gentoo ARM64 idle path.
+# GL/Vulkan-dependent extensions may need this cleared.
+gdk_disable = "gl,vulkan"
+trim_idle_heap = true
+single_instance = true
+
+[keys]
+"file.open" = "<Primary>o"
+"file.save" = "<Primary>s"
+"file.save_as" = "<Primary><Shift>s"
+"file.new" = "<Primary>n"
+"edit.undo" = "<Primary>z"
+"edit.redo" = "<Primary><Shift>z"
+
+# To install your own native Rust plugin, add a [plugins.PluginName]
+# table containing enabled = true and code = """...""" in your personal config.toml.
+# Plugin code must define: pub fn init(ed: &quicknotes::Editor)
