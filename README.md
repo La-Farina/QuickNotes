@@ -77,4 +77,4 @@ cargo test
 
 ## License
 
-MIT (see `LICENSE`).
+GNU General Public License version 3 or later (GPL-3.0-or-later; see `LICENSE`).

@@ -2,7 +2,7 @@
 name = "quicknotes"
 version = "0.2.1"
 edition = "2021"
-license = "MIT"
+license = "GPL-3.0-or-later"
 description = "Lightweight Rust + GTK4 text editor with config-defined native Rust plugins"
 
 [dependencies]
